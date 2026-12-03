@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>정지후</title>
+<meta name="description" content="정지후의 개인 사이트. 배우고 만든 것들을 모아둡니다." />
+<meta name="theme-color" content="#f4f1ea" />
+<meta property="og:title" content="정지후" />
+<meta property="og:description" content="천천히 만들고, 오래 쓰는 것을 좋아합니다. 정지후의 개인 사이트." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://jihooiskinggod-alt.github.io/" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400&family=Noto+Serif+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="#top">정지후<span class="dot">.</span></a>
+  <div class="top-meta">
+    <span class="mono hide-sm">서울, 대한민국</span>
+    <span class="mono clock"><span id="clock">--:--</span> KST</span>
+    <a class="mono mail" href="mailto:gijeongim61@gmail.com">gijeongim61@gmail.com</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- 인트로 -->
+  <section class="intro">
+    <p class="kicker mono">안녕하세요 — 반갑습니다</p>
+    <h1>
+      천천히 만들고,<br />
+      오래 쓰는 것을<br />
+      <em>좋아합니다.</em>
+    </h1>
+    <p class="lede">
+      정지후입니다. 배운 것을 직접 만들어 보며 익히는 사람이고,
+      요즘은 웹과 인터페이스에 관심이 많습니다.
+      이 사이트는 그 과정에서 남은 생각과 결과물을 모아두는 곳입니다.
+    </p>
+    <dl class="intro-meta">
+      <div><dt class="mono">현재</dt><dd>웹 프론트엔드 공부 중</dd></div>
+      <div><dt class="mono">위치</dt><dd>서울, 대한민국</dd></div>
+      <div><dt class="mono">마지막 정리</dt><dd>2025년 12월</dd></div>
+    </dl>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 01 소개 -->
+  <section class="block" id="about">
+    <p class="label mono"><span>01</span> 소개</p>
+    <div class="block-body about">
+      <div class="about-text">
+        <p>
+          무엇이든 직접 만들어 봐야 알 수 있다고 생각합니다. 책이나 강의로
+          배운 것도 손으로 한 번 옮겨 봐야 제 것이 되더라고요.
+          그래서 작더라도 끝까지 만드는 편입니다.
+        </p>
+        <p>
+          요즘은 화면이 어떻게 읽히는지에 관심이 많습니다. 예쁜 것보다
+          헷갈리지 않는 것, 빠르게 이해되는 것을 먼저 생각합니다.
+          아직 배우는 중이라 모르는 것이 훨씬 많고, 그걸 기록으로 남기고 있어요.
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt class="mono">쓰는 것</dt><dd>HTML · CSS · JavaScript</dd></div>
+        <div><dt class="mono">배우는 것</dt><dd>React, 디자인 시스템</dd></div>
+        <div><dt class="mono">관심사</dt><dd>타이포그래피, 접근성</dd></div>
+        <div><dt class="mono">좋아하는 것</dt><dd>짧은 글, 긴 산책</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 02 기록 -->
+  <section class="block" id="work">
+    <p class="label mono"><span>02</span> 기록</p>
+    <ul class="works">
+      <li class="work" data-open="false">
+        <button class="work-head" type="button">
+          <span class="mono year">2025</span>
+          <span class="work-title">기록 앱<em> — 개인 프로젝트</em></span>
+          <span class="mono cat">Web</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="work-body">
+          <p>
+            매일 쓴 짧은 메모를 모아 보는 앱. 인터넷이 없어도 쓸 수 있게
+            만들었고, 저장이 안 되는 순간이 없도록 신경 썼습니다.
+            처음으로 상태 관리를 직접 설계해 본 프로젝트입니다.
+          </p>
+          <p class="mono small">HTML · JavaScript · IndexedDB</p>
+        </div>
+      </li>
+      <li class="work" data-open="false">
+        <button class="work-head" type="button">
+          <span class="mono year">2025</span>
+          <span class="work-title">학교 행사 안내 페이지<em> — 함께 만든 것</em></span>
+          <span class="mono cat">Web</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="work-body">
+          <p>
+            행사 시간표와 장소를 한 화면에서 볼 수 있게 만든 페이지.
+            휴대폰으로 보는 사람이 대부분이라 작은 화면부터 확인했습니다.
+            열흘 동안 준비했고, 행사 당일 200명 정도가 열었습니다.
+          </p>
+          <p class="mono small">HTML · CSS</p>
+        </div>
+      </li>
+      <li class="work" data-open="false">
+        <button class="work-head" type="button">
+          <span class="mono year">2024</span>
+          <span class="work-title">사진 정리 도구<em> — 만들다 만 것</em></span>
+          <span class="mono cat">Tool</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="work-body">
+          <p>
+            폴더에 쌓인 사진을 날짜별로 나눠 주는 작은 프로그램.
+            지금은 쓰는 사람이 저 하나뿐이지만, 필요한 기능은 다 있습니다.
+          </p>
+          <p class="mono small">Python</p>
+        </div>
+      </li>
+    </ul>
+    <p class="works-note mono">+ 를 누르면 설명이 열립니다.</p>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 03 지금 -->
+  <section class="block" id="now">
+    <p class="label mono"><span>03</span> 지금</p>
+    <div class="block-body">
+      <ul class="now">
+        <li><span class="mono">읽는 것</span><p>《해방자》 — 하루에 몇 장씩</p></li>
+        <li><span class="mono">배우는 것</span><p>CSS 레이아웃, 자바스크립트 기초를 다시</p></li>
+        <li><span class="mono">만드는 것</span><p>이 사이트. 만든 것 중에 제일 마음에 듭니다</p></li>
+        <li><span class="mono">찾는 것</span><p>같이 만들어 볼 사람, 배울 수 있는 곳</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- 04 연락 -->
+  <section class="block contact" id="contact">
+    <p class="label mono"><span>04</span> 연락</p>
+    <div class="block-body">
+      <p class="contact-lede">
+        물어보실 것이나 함께 하고 싶은 일이 있으면<br />
+        편하게 메일 주세요. 늦어도 이틀 안에 답합니다.
+      </p>
+      <a class="big-mail" href="mailto:gijeongim61@gmail.com">gijeongim61@gmail.com</a>
+      <ul class="links mono">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener">Blog</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="mono">© <span id="year">2025</span> 정지후</p>
+  <p class="mono by">이 사이트는 직접 만들었습니다 · <a href="#top">위로 ↑</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
